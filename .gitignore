@@ -1,0 +1,13 @@
+.idea/
+.vscode/
+**/target/
+frontend/node_modules/
+frontend/dist/
+.env
+.codex-template-work/
+.spreadsheet-work/
+.data-tools/
+data/
+node_modules/
+frontend/*.tsbuildinfo
+frontend/pnpm-lock.yaml

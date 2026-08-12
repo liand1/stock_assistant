@@ -1,0 +1,19 @@
+spring:
+  application.name: stock-assistant
+  datasource:
+    url: ${DB_URL:jdbc:h2:file:./data/stock-assistant;MODE=PostgreSQL;AUTO_SERVER=TRUE}
+    username: ${DB_USER:sa}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate.ddl-auto: validate
+    open-in-view: false
+  flyway.enabled: true
+server:
+  port: 8080
+management.endpoints.web.exposure.include: health,info,metrics,prometheus
+market-data:
+  provider: ${MARKET_DATA_PROVIDER:demo}
+  endpoint: ${MARKET_DATA_ENDPOINT:}
+  api-key: ${MARKET_DATA_API_KEY:}
+  cron: ${MARKET_DATA_CRON:0 5 15 * * MON-FRI}
+  zone: Asia/Shanghai
